@@ -1,0 +1,11 @@
+db_user = 0d0018
+db_password =0d0018
+
+sudo service postgresql restart
+./odoo-bin -c odoo.conf
+
+
+
+
+
+

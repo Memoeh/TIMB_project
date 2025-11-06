@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Top Level Menu -->
+    <menuitem id="menu_estate_root" name="Estate" sequence="10"/>
+
+    <!-- Second Level Menu -->
+    <menuitem id="menu_estate_properties" name="Properties"
+              parent="menu_estate_root" sequence="10"/>
+
+              
+     
+
+</odoo>
